@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloud Mowers</title>
+</head>
+<body>
+<div id="hud">
+  <div id="cross"></div>
+  <div id="meter" hidden><i></i><span>Flight</span></div>
+  <div id="world">CLOUDY MEADOWS</div>
+  <div id="stats"><span>PUFFS MOWED</span><b id="count">0</b></div>
+  <div id="fps" hidden></div>
+  <div id="bag"><span id="bag-label">BACKPACK</span><b id="bag-count">0 / 100</b><div class="bar"><i id="bag-fill" style="width:0"></i></div></div>
+  <div id="gain"></div>
+  <div id="prompt" hidden><kbd>E</kbd> Sell at the Cloud Depot</div>
+  <div id="full" role="alert" hidden>BACKPACK FULL! SELL YOUR CLOUDS!</div>
+  <div id="toast"></div>
+  <div id="cut" hidden></div>
+  <div id="ability"></div>
+  <div id="vehicle-hud" hidden></div>
+  <div id="handheld-hotbar" aria-label="Handheld mower hotbar">
+    <button class="hotbar-slot active" data-slot="basic" title="Basic handheld mower">1</button>
+    <button class="hotbar-slot" data-slot="none" title="Unequip handheld mower">U</button>
+  </div>
+</div>
+<div id="panel" hidden><div class="sheet" role="dialog" aria-labelledby="panel-title">
+  <button id="close">Close</button><h2 id="panel-title">Backpack</h2>
+  <div id="tabs"><button data-tab="bag">Backpack</button><button data-tab="book">Collection Book</button></div>
+  <div id="panel-body"></div><div id="sold"></div>
+</div></div>
+<div id="coins"><i class="coin"></i><span id="coin-count">0</span></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><linearGradient id="rainbow">
+  <stop offset="0" stop-color="#ff7b7b"/><stop offset=".35" stop-color="#ffe066"/><stop offset=".65" stop-color="#7ee08a"/><stop offset="1" stop-color="#7ab6ff"/>
+</linearGradient></svg>
+<div id="fade"></div>
+<div id="menu"><div>
+  <h1>Cloud Mowers</h1>
+  <p>Your shift in Cloudy Meadows starts now. Fly out and trim those clouds.</p>
+  <dl>
+    <dt>WASD</dt><dd>Move</dd><dt>Mouse</dt><dd>Look</dd>
+    <dt>Space</dt><dd>Jump, then hold to fly up</dd>
+    <dt>Shift</dt><dd>Sprint on land, descend in air</dd>
+    <dt>Left click</dt><dd>Hold to mow</dd><dt>Tab</dt><dd>Backpack</dd><dt>B</dt><dd>Collection Book</dd><dt>E</dt><dd>Sell, shops, portal, factory, cannon, chests</dd><dt>Q / R</dt><dd>Air Boost / Auto Mower (upgrades)</dd><dt>L</dt><dd>Lightning flashes on/off</dd><dt>G</dt><dd>High / Performance graphics</dd><dt>Esc</dt><dd>Pause</dd><dt>F</dt><dd>Show FPS</dd>
+  </dl>
+  <button id="play">Start mowing</button>
+</div></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

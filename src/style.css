@@ -1,0 +1,24 @@
+html,body{margin:0;height:100%;overflow:hidden;font-family:"Trebuchet MS",system-ui,sans-serif;color:#17365c}
+canvas{display:block}
+#hud{position:fixed;inset:0;pointer-events:none}
+#cross{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-6px;border:2px solid #fff;border-radius:50%;box-shadow:0 0 3px #0006;transition:.15s}
+#cross.near{width:22px;height:22px;margin:-13px;border-color:#ffd23f}
+#meter{position:absolute;right:32px;top:25%;height:46%;width:22px;border:3px solid #fff;border-radius:14px;background:#17365c66}
+#meter[hidden]{display:none}
+#meter i{position:absolute;bottom:0;left:0;right:0;height:100%;border-radius:11px;background:#ffd23f}
+#meter.low i{background:#ff5d5d}
+#meter span{position:absolute;bottom:-28px;left:-14px;width:50px;text-align:center;color:#fff;font-weight:700;text-shadow:0 1px 3px #000a}
+#world,#stats{position:absolute;left:20px;background:#fffffff0;border:3px solid #8cc4f0;box-shadow:0 4px 0 #17365c33}
+#world{top:18px;padding:5px 14px;border-radius:20px;font-size:13px;font-weight:700;letter-spacing:.08em}
+#stats{bottom:20px;min-width:110px;padding:8px 16px;border-radius:16px}
+#stats span{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;color:#4a6d96}
+#stats b{font-size:32px;line-height:1.1;color:#2477c9}
+#fps{position:absolute;right:20px;top:18px;color:#fff;font-weight:700;text-shadow:0 1px 3px #000a}
+#toast{position:absolute;bottom:23%;width:100%;text-align:center;color:#fff;font-size:20px;font-weight:700;text-shadow:0 2px 6px #000a}
+#menu{position:fixed;inset:0;display:grid;place-items:center;background:#17365c55}
+#menu[hidden]{display:none}
+#menu>div{background:#fff;border-radius:28px;padding:24px 36px;max-width:420px;max-height:90vh;overflow:auto;box-shadow:0 12px 0 #8cc4f0}
+h1{margin:0;font-size:40px;color:#2477c9}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
+dt{font-weight:700}dd{margin:0}
+button{font:700 20px inherit;width:100%;padding:12px;border:0;border-radius:14px;background:#ffd23f;color:#17365c;box-shadow:0 5px 0 #d99b16;cursor:pointer}
